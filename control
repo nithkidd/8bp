@@ -1,0 +1,8 @@
+Package: com.yra.eightballhack
+Name: 8BallHack
+Version: 1.0.0
+Architecture: iphoneos-arm
+Description: Long shot hack for 8 Ball Pool
+Maintainer: Yra
+Author: Yra
+Section: Tweaks
